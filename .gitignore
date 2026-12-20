@@ -1,2 +1,8 @@
 /target
 **.DS_Store
+
+# Release packages from the Makefile and build-release.sh
+/releases
+
+# Nix
+.direnv/
